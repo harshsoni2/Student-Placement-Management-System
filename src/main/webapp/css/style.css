@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.register-page{
+    align-items: flex-start;
+    padding: 30px 0;
+}
+
+.login-container {
+    background-color: white;
+    width: 400px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.login-container h1 {
+    text-align: center;
+    color: #243b55;
+    margin-bottom: 10px;
+}
+
+.login-container p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #243b55;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #243b55;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #141e30;
+}
+
+.login-container a {
+    color: #243b55;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-container a:hover {
+    text-decoration: underline;
+}
+.register-container {
+    width: 450px;
+    max-width: 95%;
+    margin: 30px 0;
+}
+
+.register-container h1 {
+    margin-bottom: 10px;
+}
+
+.register-container .form-group {
+    margin-bottom: 15px;
+}
+
+.register-container button {
+    margin-top: 5px;
+}
+
+@media (max-width: 500px) {
+    .register-container {
+        padding: 25px;
+    }
+}
+/* Company Management Page */
+
+body.company-page {
+    display: block;
+    min-height: 100vh;
+    padding: 30px 0;
+}
+
+.company-page .company-container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+.company-page .company-container h1 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.company-page .company-container h2 {
+    color: #243b55;
+    margin: 25px 0 18px;
+}
+
+.company-page .company-container form {
+    max-width: 550px;
+}
+
+.company-page .table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.company-page .company-table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+}
+
+.company-page .company-table th,
+.company-page .company-table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.company-page .company-table th {
+    background: #243b55;
+    color: white;
+}
+
+.company-page .company-table tr:nth-child(even) {
+    background: #f3f6fa;
+}
+
+.company-page .company-table .actions-cell {
+    min-width: 260px;
+}
+
+.company-page .company-table input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.company-page .company-table button {
+    padding: 10px;
+    font-size: 14px;
+}
